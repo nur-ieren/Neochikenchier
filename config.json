@@ -1,0 +1,14 @@
+{
+  "monitorOffMinutes": 15,
+  "shutdownAfterMonitorOffMinutes": 60,
+  "warningMinutes": 5,
+  "finalCountdownSeconds": 30,
+  "soundIntervalSeconds": 20,
+  "soundVolume": 0.67,
+  "finalSoundVolume": 1.0,
+  "legacySound": false,
+  "warningSoundPath": "",
+  "xsoEnabled": true,
+  "xsoPort": 42070,
+  "xsoNotifyIntervalSeconds": 60
+}

@@ -1,547 +1,184 @@
-﻿2026-11-24 13:58:27 [INFO] 起動: Phase 1 / MonitorOffSeconds=30 Poll=1s Grace=10s DryRun=True
-2026-11-24 13:58:27 [INFO] このバージョンにはシャットダウン・スリープ処理は含まれません。
-2026-11-24 13:59:28 [INFO] 状態=Watching idle=0s
-2026-11-24 14:00:28 [INFO] 状態=Watching idle=0s
-2026-11-24 14:01:19 [INFO] 停止
-2026-11-24 14:01:42 [INFO] 起動: Phase 1 / MonitorOffSeconds=30 Poll=1s Grace=10s DryRun=True
-2026-11-24 14:01:42 [INFO] このバージョンにはシャットダウン・スリープ処理は含まれません。
-2026-11-24 14:01:52 [INFO] 状態=Watching idle=0s
-2026-11-24 14:02:02 [INFO] 状態=Watching idle=0s
-2026-11-24 14:02:12 [INFO] 状態=Watching idle=0s
-2026-11-24 14:02:22 [INFO] 状態=Watching idle=0s
-2026-11-24 14:02:32 [INFO] 状態=Watching idle=0s
-2026-11-24 14:02:37 [INFO] 停止
-2026-11-24 15:20:04 [INFO] 起動: Phase 1 / MonitorOffSeconds=30 Poll=1s Grace=10s DryRun=True
-2026-11-24 15:20:04 [INFO] このバージョンにはシャットダウン・スリープ処理は含まれません。
-2026-11-24 15:20:14 [INFO] 状態=Watching idle=10s
-2026-11-24 15:20:25 [INFO] 状態=Watching idle=20s
-2026-11-24 15:20:35 [INFO] [DryRun] モニターOFF条件に到達（idle=30s）。実際には消しません。
-2026-11-24 15:20:35 [INFO] 状態: Watching -> MonitorOff
-2026-11-24 15:20:35 [INFO] 状態=MonitorOff idle=30s
-2026-11-24 15:20:45 [INFO] 状態=MonitorOff idle=40s
-2026-11-24 15:20:50 [INFO] 入力を検出（直前のアイドル 44 秒）。カウントをリセット。
-2026-11-24 15:20:50 [INFO] 状態: MonitorOff -> Watching（モニターはWindowsにより復帰）
-2026-11-24 15:20:51 [INFO] 停止
-2026-11-24 15:21:27 [INFO] 起動: Phase 1 / MonitorOffSeconds=30 Poll=1s Grace=10s DryRun=False
-2026-11-24 15:21:27 [INFO] このバージョンにはシャットダウン・スリープ処理は含まれません。
-2026-11-24 15:21:38 [INFO] 状態=Watching idle=11s
-2026-11-24 15:21:48 [INFO] 状態=Watching idle=21s
-2026-11-24 15:21:58 [INFO] モニターOFFを送信（idle=31s）
-2026-11-24 15:21:58 [INFO] 状態: Watching -> MonitorOff
-2026-11-24 15:21:58 [INFO] 状態=MonitorOff idle=31s
-2026-11-24 15:22:05 [INFO] 入力を検出（直前のアイドル 37 秒）。カウントをリセット。
-2026-11-24 15:22:05 [INFO] 状態: MonitorOff -> Watching（モニターはWindowsにより復帰）
-2026-11-24 15:22:08 [INFO] 状態=Watching idle=1s
-2026-11-24 15:22:12 [INFO] 停止
-2026-11-25 01:07:08 [INFO] 起動: Phase 1 / MonitorOffSeconds=900 Poll=1s Grace=10s DryRun=True
-2026-11-25 01:07:08 [INFO] このバージョンにはシャットダウン・スリープ処理は含まれません。
-2026-11-25 01:07:30 [INFO] 入力を検出（直前のアイドル 22 秒）。カウントをリセット。
-2026-11-25 01:08:00 [INFO] 入力を検出（直前のアイドル 28 秒）。カウントをリセット。
-2026-11-25 01:08:09 [INFO] 状態=Watching idle=0s
-2026-11-25 01:08:14 [INFO] 停止
-2026-11-25 22:58:36 [INFO] 起動: Phase 1 / MonitorOffSeconds=900 Poll=1s Grace=10s DryRun=True
-2026-11-25 22:58:36 [INFO] このバージョンにはシャットダウン・スリープ処理は含まれません。
-2026-11-25 22:59:37 [INFO] 状態=Watching idle=52s
-2026-11-25 23:00:37 [INFO] 状態=Watching idle=112s
-2026-11-25 23:01:38 [INFO] 状態=Watching idle=173s
-2026-11-25 23:02:39 [INFO] 状態=Watching idle=234s
-2026-11-25 23:03:39 [INFO] 状態=Watching idle=294s
-2026-11-25 23:04:40 [INFO] 状態=Watching idle=355s
-2026-11-25 23:05:41 [INFO] 状態=Watching idle=415s
-2026-11-25 23:06:41 [INFO] 状態=Watching idle=476s
-2026-11-25 23:07:42 [INFO] 状態=Watching idle=537s
-2026-11-25 23:08:43 [INFO] 状態=Watching idle=598s
-2026-11-25 23:09:43 [INFO] 状態=Watching idle=658s
-2026-11-25 23:10:44 [INFO] 状態=Watching idle=719s
-2026-11-25 23:11:45 [INFO] 状態=Watching idle=780s
-2026-11-25 23:12:45 [INFO] 状態=Watching idle=840s
-2026-11-25 23:13:46 [INFO] [DryRun] モニターOFF条件に到達（idle=901s）。実際には消しません。
-2026-11-25 23:13:46 [INFO] 状態: Watching -> MonitorOff
-2026-11-25 23:13:46 [INFO] 状態=MonitorOff idle=901s
-2026-11-25 23:14:47 [INFO] 状態=MonitorOff idle=962s
-2026-11-25 23:15:48 [INFO] 状態=MonitorOff idle=1,022s
-2026-11-25 23:16:48 [INFO] 状態=MonitorOff idle=1,083s
-2026-11-25 23:17:49 [INFO] 状態=MonitorOff idle=1,144s
-2026-11-25 23:18:50 [INFO] 状態=MonitorOff idle=1,205s
-2026-11-25 23:19:51 [INFO] 状態=MonitorOff idle=1,266s
-2026-11-25 23:20:52 [INFO] 状態=MonitorOff idle=1,326s
-2026-11-25 23:21:52 [INFO] 状態=MonitorOff idle=1,387s
-2026-11-25 23:22:53 [INFO] 状態=MonitorOff idle=1,448s
-2026-11-25 23:23:54 [INFO] 状態=MonitorOff idle=1,508s
-2026-11-25 23:24:54 [INFO] 状態=MonitorOff idle=1,569s
-2026-11-25 23:25:55 [INFO] 状態=MonitorOff idle=1,630s
-2026-11-25 23:26:56 [INFO] 状態=MonitorOff idle=1,691s
-2026-11-25 23:27:56 [INFO] 状態=MonitorOff idle=1,751s
-2026-11-25 23:28:57 [INFO] 状態=MonitorOff idle=1,812s
-2026-11-25 23:29:58 [INFO] 状態=MonitorOff idle=1,873s
-2026-11-25 23:30:58 [INFO] 状態=MonitorOff idle=1,933s
-2026-11-25 23:31:59 [INFO] 状態=MonitorOff idle=1,994s
-2026-11-25 23:33:00 [INFO] 状態=MonitorOff idle=2,055s
-2026-11-25 23:34:01 [INFO] 状態=MonitorOff idle=2,116s
-2026-11-25 23:35:01 [INFO] 状態=MonitorOff idle=2,176s
-2026-11-25 23:36:02 [INFO] 状態=MonitorOff idle=2,237s
-2026-11-25 23:37:03 [INFO] 状態=MonitorOff idle=2,298s
-2026-11-25 23:38:03 [INFO] 状態=MonitorOff idle=2,358s
-2026-11-25 23:39:04 [INFO] 状態=MonitorOff idle=2,419s
-2026-11-25 23:40:05 [INFO] 状態=MonitorOff idle=2,480s
-2026-11-25 23:41:06 [INFO] 状態=MonitorOff idle=2,540s
-2026-11-25 23:42:06 [INFO] 状態=MonitorOff idle=2,601s
-2026-11-25 23:43:07 [INFO] 状態=MonitorOff idle=2,662s
-2026-11-25 23:44:08 [INFO] 状態=MonitorOff idle=2,723s
-2026-11-25 23:45:08 [INFO] 状態=MonitorOff idle=2,783s
-2026-11-25 23:46:09 [INFO] 状態=MonitorOff idle=2,844s
-2026-11-25 23:47:10 [INFO] 状態=MonitorOff idle=2,905s
-2026-11-25 23:48:10 [INFO] 状態=MonitorOff idle=2,965s
-2026-11-25 23:49:11 [INFO] 状態=MonitorOff idle=3,026s
-2026-11-25 23:50:12 [INFO] 状態=MonitorOff idle=3,087s
-2026-11-25 23:51:12 [INFO] 状態=MonitorOff idle=3,147s
-2026-11-25 23:52:13 [INFO] 状態=MonitorOff idle=3,208s
-2026-11-25 23:53:14 [INFO] 状態=MonitorOff idle=3,269s
-2026-11-25 23:54:14 [INFO] 状態=MonitorOff idle=3,329s
-2026-11-25 23:55:15 [INFO] 状態=MonitorOff idle=3,390s
-2026-11-25 23:56:16 [INFO] 状態=MonitorOff idle=3,450s
-2026-11-25 23:57:16 [INFO] 状態=MonitorOff idle=3,511s
-2026-11-25 23:58:17 [INFO] 状態=MonitorOff idle=3,572s
-2026-11-25 23:59:18 [INFO] 状態=MonitorOff idle=3,633s
-2026-11-26 00:00:18 [INFO] 状態=MonitorOff idle=3,693s
-2026-11-26 00:01:19 [INFO] 状態=MonitorOff idle=3,754s
-2026-11-26 00:02:20 [INFO] 状態=MonitorOff idle=3,814s
-2026-11-26 00:03:20 [INFO] 状態=MonitorOff idle=3,875s
-2026-11-26 00:04:21 [INFO] 状態=MonitorOff idle=3,936s
-2026-11-26 00:05:22 [INFO] 状態=MonitorOff idle=3,996s
-2026-11-26 00:06:22 [INFO] 状態=MonitorOff idle=4,057s
-2026-11-26 00:07:23 [INFO] 状態=MonitorOff idle=4,118s
-2026-11-26 00:08:24 [INFO] 状態=MonitorOff idle=4,179s
-2026-11-26 00:09:24 [INFO] 状態=MonitorOff idle=4,239s
-2026-11-26 00:10:25 [INFO] 状態=MonitorOff idle=4,300s
-2026-11-26 00:11:26 [INFO] 状態=MonitorOff idle=4,361s
-2026-11-26 00:12:27 [INFO] 状態=MonitorOff idle=4,421s
-2026-11-26 00:13:27 [INFO] 状態=MonitorOff idle=4,482s
-2026-11-26 00:14:28 [INFO] 状態=MonitorOff idle=4,543s
-2026-11-26 00:15:29 [INFO] 状態=MonitorOff idle=4,603s
-2026-11-26 00:16:29 [INFO] 状態=MonitorOff idle=4,664s
-2026-11-26 00:17:30 [INFO] 状態=MonitorOff idle=4,725s
-2026-11-26 00:18:31 [INFO] 状態=MonitorOff idle=4,786s
-2026-11-26 00:19:32 [INFO] 状態=MonitorOff idle=4,846s
-2026-11-26 00:20:16 [INFO] 入力を検出（直前のアイドル 4,890 秒）。カウントをリセット。
-2026-11-26 00:20:16 [INFO] 状態: MonitorOff -> Watching（モニターはWindowsにより復帰）
-2026-11-26 00:20:32 [INFO] 状態=Watching idle=16s
-2026-11-26 00:21:33 [INFO] 状態=Watching idle=77s
-2026-11-26 00:22:34 [INFO] 状態=Watching idle=138s
-2026-11-26 00:23:34 [INFO] 状態=Watching idle=198s
-2026-11-26 00:24:35 [INFO] 状態=Watching idle=259s
-2026-11-26 00:25:36 [INFO] 状態=Watching idle=320s
-2026-11-26 00:26:36 [INFO] 状態=Watching idle=381s
-2026-11-26 00:27:37 [INFO] 状態=Watching idle=441s
-2026-11-26 00:28:38 [INFO] 状態=Watching idle=502s
-2026-11-26 00:29:21 [INFO] 入力を検出（直前のアイドル 544 秒）。カウントをリセット。
-2026-11-26 00:29:38 [INFO] 状態=Watching idle=17s
-2026-11-26 00:30:39 [INFO] 状態=Watching idle=78s
-2026-11-26 00:31:40 [INFO] 状態=Watching idle=139s
-2026-11-26 00:32:40 [INFO] 状態=Watching idle=199s
-2026-11-26 00:33:41 [INFO] 状態=Watching idle=260s
-2026-11-26 00:34:42 [INFO] 状態=Watching idle=321s
-2026-11-26 00:35:42 [INFO] 状態=Watching idle=381s
-2026-11-26 00:36:43 [INFO] 状態=Watching idle=442s
-2026-11-26 00:37:44 [INFO] 状態=Watching idle=503s
-2026-11-26 00:38:44 [INFO] 状態=Watching idle=563s
-2026-11-26 00:39:45 [INFO] 状態=Watching idle=624s
-2026-11-26 00:40:46 [INFO] 状態=Watching idle=685s
-2026-11-26 00:41:46 [INFO] 状態=Watching idle=745s
-2026-11-26 00:42:47 [INFO] 状態=Watching idle=806s
-2026-11-26 00:43:48 [INFO] 状態=Watching idle=867s
-2026-11-26 00:44:21 [INFO] [DryRun] モニターOFF条件に到達（idle=900s）。実際には消しません。
-2026-11-26 00:44:21 [INFO] 状態: Watching -> MonitorOff
-2026-11-26 00:44:48 [INFO] 状態=MonitorOff idle=927s
-2026-11-26 00:45:49 [INFO] 状態=MonitorOff idle=988s
-2026-11-26 00:46:50 [INFO] 状態=MonitorOff idle=1,049s
-2026-11-26 00:47:51 [INFO] 状態=MonitorOff idle=1,109s
-2026-11-26 00:48:51 [INFO] 状態=MonitorOff idle=1,170s
-2026-11-26 00:49:52 [INFO] 状態=MonitorOff idle=1,231s
-2026-11-26 00:50:53 [INFO] 状態=MonitorOff idle=1,292s
-2026-11-26 00:51:53 [INFO] 状態=MonitorOff idle=1,352s
-2026-11-26 00:52:54 [INFO] 状態=MonitorOff idle=1,413s
-2026-11-26 00:53:55 [INFO] 状態=MonitorOff idle=1,474s
-2026-11-26 00:54:55 [INFO] 状態=MonitorOff idle=1,534s
-2026-11-26 00:55:56 [INFO] 状態=MonitorOff idle=1,595s
-2026-11-26 00:56:57 [INFO] 状態=MonitorOff idle=1,656s
-2026-11-26 00:57:57 [INFO] 状態=MonitorOff idle=1,716s
-2026-11-26 00:58:58 [INFO] 状態=MonitorOff idle=1,777s
-2026-11-26 00:59:59 [INFO] 状態=MonitorOff idle=1,838s
-2026-11-26 01:00:59 [INFO] 状態=MonitorOff idle=1,898s
-2026-11-26 01:02:00 [INFO] 状態=MonitorOff idle=1,959s
-2026-11-26 01:03:01 [INFO] 状態=MonitorOff idle=2,020s
-2026-11-26 01:04:01 [INFO] 状態=MonitorOff idle=2,080s
-2026-11-26 01:05:02 [INFO] 状態=MonitorOff idle=2,141s
-2026-11-26 01:06:03 [INFO] 状態=MonitorOff idle=2,202s
-2026-11-26 01:07:03 [INFO] 状態=MonitorOff idle=2,262s
-2026-11-26 01:08:04 [INFO] 状態=MonitorOff idle=2,323s
-2026-11-26 01:09:05 [INFO] 状態=MonitorOff idle=2,384s
-2026-11-26 01:10:05 [INFO] 状態=MonitorOff idle=2,444s
-2026-11-26 01:11:06 [INFO] 状態=MonitorOff idle=2,505s
-2026-11-26 01:12:07 [INFO] 状態=MonitorOff idle=2,566s
-2026-11-26 01:13:08 [INFO] 状態=MonitorOff idle=2,627s
-2026-11-26 01:14:08 [INFO] 状態=MonitorOff idle=2,687s
-2026-11-26 01:15:09 [INFO] 状態=MonitorOff idle=2,748s
-2026-11-26 01:16:10 [INFO] 状態=MonitorOff idle=2,809s
-2026-11-26 01:17:10 [INFO] 状態=MonitorOff idle=2,869s
-2026-11-26 01:18:11 [INFO] 状態=MonitorOff idle=2,930s
-2026-11-26 01:19:12 [INFO] 状態=MonitorOff idle=2,991s
-2026-11-26 01:20:13 [INFO] 状態=MonitorOff idle=3,052s
-2026-11-26 01:21:13 [INFO] 状態=MonitorOff idle=3,112s
-2026-11-26 01:22:14 [INFO] 状態=MonitorOff idle=3,173s
-2026-11-26 01:23:15 [INFO] 状態=MonitorOff idle=3,234s
-2026-11-26 01:24:15 [INFO] 状態=MonitorOff idle=3,294s
-2026-11-26 01:25:16 [INFO] 状態=MonitorOff idle=3,355s
-2026-11-26 01:26:17 [INFO] 状態=MonitorOff idle=3,416s
-2026-11-26 01:27:17 [INFO] 状態=MonitorOff idle=3,476s
-2026-11-26 01:28:18 [INFO] 状態=MonitorOff idle=3,537s
-2026-11-26 01:29:19 [INFO] 状態=MonitorOff idle=3,598s
-2026-11-26 01:30:19 [INFO] 状態=MonitorOff idle=3,658s
-2026-11-26 01:31:20 [INFO] 状態=MonitorOff idle=3,719s
-2026-11-26 01:32:21 [INFO] 状態=MonitorOff idle=3,780s
-2026-11-26 01:33:22 [INFO] 状態=MonitorOff idle=3,841s
-2026-11-26 01:34:22 [INFO] 状態=MonitorOff idle=3,901s
-2026-11-26 01:35:23 [INFO] 状態=MonitorOff idle=3,962s
-2026-11-26 01:36:24 [INFO] 状態=MonitorOff idle=4,023s
-2026-11-26 01:36:43 [INFO] 入力を検出（直前のアイドル 4,041 秒）。カウントをリセット。
-2026-11-26 01:36:43 [INFO] 状態: MonitorOff -> Watching（モニターはWindowsにより復帰）
-2026-11-26 01:37:06 [INFO] 入力を検出（直前のアイドル 19 秒）。カウントをリセット。
-2026-11-26 01:37:19 [INFO] 入力を検出（直前のアイドル 11 秒）。カウントをリセット。
-2026-11-26 01:37:25 [INFO] 状態=Watching idle=0s
-2026-11-26 01:37:44 [INFO] 入力を検出（直前のアイドル 11 秒）。カウントをリセット。
-2026-11-26 01:38:16 [INFO] 入力を検出（直前のアイドル 31 秒）。カウントをリセット。
-2026-11-26 01:38:25 [INFO] 状態=Watching idle=3s
-2026-11-26 01:38:28 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
-2026-11-26 01:38:42 [INFO] 入力を検出（直前のアイドル 12 秒）。カウントをリセット。
-2026-11-26 01:39:26 [INFO] 状態=Watching idle=45s
-2026-11-26 01:40:27 [INFO] 状態=Watching idle=106s
-2026-11-26 01:41:27 [INFO] 状態=Watching idle=166s
-2026-11-26 01:42:28 [INFO] 状態=Watching idle=227s
-2026-11-26 01:43:29 [INFO] 状態=Watching idle=288s
-2026-11-26 01:44:30 [INFO] 状態=Watching idle=349s
-2026-11-26 01:45:30 [INFO] 状態=Watching idle=409s
-2026-11-26 01:46:31 [INFO] 状態=Watching idle=470s
-2026-11-26 01:47:32 [INFO] 状態=Watching idle=531s
-2026-11-26 01:48:32 [INFO] 状態=Watching idle=591s
-2026-11-26 01:49:33 [INFO] 状態=Watching idle=652s
-2026-11-26 01:50:34 [INFO] 状態=Watching idle=713s
-2026-11-26 01:51:35 [INFO] 状態=Watching idle=774s
-2026-11-26 01:52:35 [INFO] 状態=Watching idle=834s
-2026-11-26 01:53:36 [INFO] 状態=Watching idle=895s
-2026-11-26 01:53:42 [INFO] [DryRun] モニターOFF条件に到達（idle=901s）。実際には消しません。
-2026-11-26 01:53:42 [INFO] 状態: Watching -> MonitorOff
-2026-11-26 01:54:37 [INFO] 状態=MonitorOff idle=956s
-2026-11-26 01:55:37 [INFO] 状態=MonitorOff idle=1,016s
-2026-11-26 01:56:38 [INFO] 状態=MonitorOff idle=1,077s
-2026-11-26 01:57:39 [INFO] 状態=MonitorOff idle=1,138s
-2026-11-26 01:58:39 [INFO] 状態=MonitorOff idle=1,198s
-2026-11-26 01:59:40 [INFO] 状態=MonitorOff idle=1,259s
-2026-11-26 02:00:41 [INFO] 状態=MonitorOff idle=1,320s
-2026-11-26 02:01:41 [INFO] 状態=MonitorOff idle=1,380s
-2026-11-26 02:02:42 [INFO] 状態=MonitorOff idle=1,441s
-2026-11-26 02:03:43 [INFO] 状態=MonitorOff idle=1,502s
-2026-11-26 02:04:43 [INFO] 状態=MonitorOff idle=1,562s
-2026-11-26 02:05:13 [INFO] 入力を検出（直前のアイドル 1,591 秒）。カウントをリセット。
-2026-11-26 02:05:13 [INFO] 状態: MonitorOff -> Watching（モニターはWindowsにより復帰）
-2026-11-26 02:05:44 [INFO] 状態=Watching idle=32s
-2026-11-26 02:06:45 [INFO] 状態=Watching idle=93s
-2026-11-26 02:07:45 [INFO] 状態=Watching idle=153s
-2026-11-26 02:08:46 [INFO] 状態=Watching idle=214s
-2026-11-26 02:09:47 [INFO] 状態=Watching idle=275s
-2026-11-26 02:10:35 [INFO] 入力を検出（直前のアイドル 322 秒）。カウントをリセット。
-2026-11-26 02:10:48 [INFO] 状態=Watching idle=1s
-2026-11-26 02:11:48 [INFO] 状態=Watching idle=15s
-2026-11-26 02:12:42 [INFO] 入力を検出（直前のアイドル 68 秒）。カウントをリセット。
-2026-11-26 02:12:49 [INFO] 状態=Watching idle=4s
-2026-11-26 02:12:55 [INFO] 入力を検出（直前のアイドル 9 秒）。カウントをリセット。
-2026-11-26 02:13:03 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
-2026-11-26 02:13:18 [INFO] 入力を検出（直前のアイドル 15 秒）。カウントをリセット。
-2026-11-26 02:13:50 [INFO] 状態=Watching idle=32s
-2026-11-26 02:14:50 [INFO] 状態=Watching idle=92s
-2026-11-26 02:15:51 [INFO] 状態=Watching idle=153s
-2026-11-26 02:16:52 [INFO] 状態=Watching idle=214s
-2026-11-26 02:17:52 [INFO] 状態=Watching idle=275s
-2026-11-26 02:18:53 [INFO] 状態=Watching idle=335s
-2026-11-26 02:19:54 [INFO] 状態=Watching idle=396s
-2026-11-26 02:20:54 [INFO] 状態=Watching idle=457s
-2026-11-26 02:21:55 [INFO] 状態=Watching idle=517s
-2026-11-26 02:22:56 [INFO] 状態=Watching idle=578s
-2026-11-26 02:23:56 [INFO] 状態=Watching idle=639s
-2026-11-26 02:24:57 [INFO] 状態=Watching idle=699s
-2026-11-26 02:25:58 [INFO] 状態=Watching idle=760s
-2026-11-26 02:26:58 [INFO] 状態=Watching idle=820s
-2026-11-26 02:27:59 [INFO] 状態=Watching idle=881s
-2026-11-26 02:28:18 [INFO] [DryRun] モニターOFF条件に到達（idle=900s）。実際には消しません。
-2026-11-26 02:28:18 [INFO] 状態: Watching -> MonitorOff
-2026-11-26 02:28:59 [INFO] 状態=MonitorOff idle=942s
-2026-11-26 02:30:00 [INFO] 状態=MonitorOff idle=1,002s
-2026-11-26 02:31:01 [INFO] 状態=MonitorOff idle=1,063s
-2026-11-26 02:32:01 [INFO] 状態=MonitorOff idle=1,124s
-2026-11-26 02:33:02 [INFO] 状態=MonitorOff idle=1,184s
-2026-11-26 02:34:03 [INFO] 状態=MonitorOff idle=1,245s
-2026-11-26 02:35:03 [INFO] 状態=MonitorOff idle=1,306s
-2026-11-26 02:36:04 [INFO] 状態=MonitorOff idle=1,366s
-2026-11-26 02:37:05 [INFO] 状態=MonitorOff idle=1,427s
-2026-11-26 02:38:05 [INFO] 状態=MonitorOff idle=1,488s
-2026-11-26 02:39:06 [INFO] 状態=MonitorOff idle=1,548s
-2026-11-26 02:40:07 [INFO] 状態=MonitorOff idle=1,609s
-2026-11-26 02:41:07 [INFO] 状態=MonitorOff idle=1,670s
-2026-11-26 02:42:08 [INFO] 状態=MonitorOff idle=1,730s
-2026-11-26 02:43:09 [INFO] 状態=MonitorOff idle=1,791s
-2026-11-26 02:44:09 [INFO] 状態=MonitorOff idle=1,852s
-2026-11-26 02:45:10 [INFO] 状態=MonitorOff idle=1,912s
-2026-11-26 02:46:11 [INFO] 状態=MonitorOff idle=1,973s
-2026-11-26 02:47:11 [INFO] 状態=MonitorOff idle=2,034s
-2026-11-26 02:48:12 [INFO] 状態=MonitorOff idle=2,094s
-2026-11-26 02:49:13 [INFO] 状態=MonitorOff idle=2,155s
-2026-11-26 02:50:13 [INFO] 状態=MonitorOff idle=2,215s
-2026-11-26 02:51:14 [INFO] 状態=MonitorOff idle=2,276s
-2026-11-26 02:52:14 [INFO] 状態=MonitorOff idle=2,337s
-2026-11-26 02:53:15 [INFO] 状態=MonitorOff idle=2,397s
-2026-11-26 02:53:17 [INFO] 入力を検出（直前のアイドル 2,398 秒）。カウントをリセット。
-2026-11-26 02:53:17 [INFO] 状態: MonitorOff -> Watching（モニターはWindowsにより復帰）
-2026-11-26 02:53:26 [INFO] 入力を検出（直前のアイドル 6 秒）。カウントをリセット。
-2026-11-26 02:54:16 [INFO] 状態=Watching idle=40s
-2026-11-26 02:55:16 [INFO] 状態=Watching idle=101s
-2026-11-26 02:56:17 [INFO] 状態=Watching idle=161s
-2026-11-26 02:57:18 [INFO] 状態=Watching idle=222s
-2026-11-26 02:58:19 [INFO] 状態=Watching idle=283s
-2026-11-26 02:59:19 [INFO] 状態=Watching idle=343s
-2026-11-26 03:00:20 [INFO] 状態=Watching idle=404s
-2026-11-26 03:01:21 [INFO] 状態=Watching idle=465s
-2026-11-26 03:01:23 [INFO] 入力を検出（直前のアイドル 466 秒）。カウントをリセット。
-2026-11-26 03:01:53 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
-2026-11-26 03:02:04 [INFO] 入力を検出（直前のアイドル 11 秒）。カウントをリセット。
-2026-11-26 03:02:21 [INFO] 状態=Watching idle=8s
-2026-11-26 03:02:26 [INFO] 入力を検出（直前のアイドル 12 秒）。カウントをリセット。
-2026-11-26 03:02:34 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
-2026-11-26 03:03:22 [INFO] 状態=Watching idle=48s
-2026-11-26 03:04:23 [INFO] 状態=Watching idle=109s
-2026-11-26 03:05:23 [INFO] 状態=Watching idle=170s
-2026-11-26 03:06:24 [INFO] 状態=Watching idle=230s
-2026-11-26 03:07:25 [INFO] 状態=Watching idle=291s
-2026-11-26 03:08:26 [INFO] 状態=Watching idle=352s
-2026-11-26 03:09:26 [INFO] 状態=Watching idle=413s
-2026-11-26 03:10:27 [INFO] 状態=Watching idle=473s
-2026-11-26 03:11:28 [INFO] 状態=Watching idle=534s
-2026-11-26 03:12:03 [INFO] 入力を検出（直前のアイドル 568 秒）。カウントをリセット。
-2026-11-26 03:12:28 [INFO] 状態=Watching idle=0s
-2026-11-26 03:12:42 [INFO] 入力を検出（直前のアイドル 8 秒）。カウントをリセット。
-2026-11-26 03:13:29 [INFO] 状態=Watching idle=0s
-2026-11-26 03:13:49 [INFO] 入力を検出（直前のアイドル 13 秒）。カウントをリセット。
-2026-11-26 03:14:29 [INFO] 状態=Watching idle=40s
-2026-11-26 03:15:30 [INFO] 状態=Watching idle=100s
-2026-11-26 03:16:20 [INFO] 入力を検出（直前のアイドル 149 秒）。カウントをリセット。
-2026-11-26 03:16:31 [INFO] 状態=Watching idle=0s
-2026-11-26 03:17:03 [INFO] 入力を検出（直前のアイドル 27 秒）。カウントをリセット。
-2026-11-26 03:17:31 [INFO] 状態=Watching idle=0s
-2026-11-26 03:17:40 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
-2026-11-26 03:17:58 [INFO] 入力を検出（直前のアイドル 14 秒）。カウントをリセット。
-2026-11-26 03:18:32 [INFO] 状態=Watching idle=7s
-2026-11-26 03:18:33 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
-2026-11-26 03:18:44 [INFO] 入力を検出（直前のアイドル 10 秒）。カウントをリセット。
-2026-11-26 03:19:28 [INFO] 入力を検出（直前のアイドル 10 秒）。カウントをリセット。
-2026-11-26 03:19:32 [INFO] 状態=Watching idle=0s
-2026-11-26 03:20:07 [INFO] 入力を検出（直前のアイドル 20 秒）。カウントをリセット。
-2026-11-26 03:20:33 [INFO] 状態=Watching idle=1s
-2026-11-26 03:20:45 [INFO] 入力を検出（直前のアイドル 10 秒）。カウントをリセット。
-2026-11-26 03:20:51 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
-2026-11-26 03:21:33 [INFO] 状態=Watching idle=17s
-2026-11-26 03:21:38 [INFO] 入力を検出（直前のアイドル 21 秒）。カウントをリセット。
-2026-11-26 03:22:21 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
-2026-11-26 03:22:34 [INFO] 状態=Watching idle=0s
-2026-11-26 03:23:10 [INFO] 入力を検出（直前のアイドル 23 秒）。カウントをリセット。
-2026-11-26 03:23:25 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
-2026-11-26 03:23:35 [INFO] 状態=Watching idle=4s
-2026-11-26 03:23:42 [INFO] 入力を検出（直前のアイドル 6 秒）。カウントをリセット。
-2026-11-26 03:24:35 [INFO] 状態=Watching idle=1s
-2026-11-26 03:25:10 [INFO] 入力を検出（直前のアイドル 8 秒）。カウントをリセット。
-2026-11-26 03:25:36 [INFO] 状態=Watching idle=0s
-2026-11-26 03:26:37 [INFO] 状態=Watching idle=0s
-2026-11-26 03:27:37 [INFO] 状態=Watching idle=0s
-2026-11-26 03:28:16 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
-2026-11-26 03:28:27 [INFO] 入力を検出（直前のアイドル 8 秒）。カウントをリセット。
-2026-11-26 03:28:38 [INFO] 状態=Watching idle=6s
-2026-11-26 03:28:39 [INFO] 入力を検出（直前のアイドル 6 秒）。カウントをリセット。
-2026-11-26 03:28:55 [INFO] 入力を検出（直前のアイドル 8 秒）。カウントをリセット。
-2026-11-26 03:29:12 [INFO] 入力を検出（直前のアイドル 8 秒）。カウントをリセット。
-2026-11-26 03:29:25 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
-2026-11-26 03:29:39 [INFO] 状態=Watching idle=1s
-2026-11-26 03:29:59 [INFO] 入力を検出（直前のアイドル 20 秒）。カウントをリセット。
-2026-11-26 03:30:39 [INFO] 状態=Watching idle=0s
-2026-11-26 03:30:46 [INFO] 停止
-2026-11-26 03:32:47 [INFO] 起動: Phase 2 / MonitorOff=20s Warn=40s Shutdown=70s FinalCountdown=30s DryRun=True
-2026-11-26 03:32:47 [INFO] テストモード: シャットダウン条件に到達してもログのみで、実際には実行しません。
-2026-11-26 03:32:47 [INFO] 起動時点のアイドル 1 秒は 0 として扱います。
-2026-11-26 03:32:57 [INFO] 状態=Watching idle=10s 実効=9s
-2026-11-26 03:33:07 [INFO] 状態=Watching idle=20s 実効=19s
-2026-11-26 03:33:08 [INFO] [DryRun] モニターOFF条件に到達（実効idle=20s）。実際には消しません。
-2026-11-26 03:33:08 [INFO] 状態: Watching -> MonitorOff
-2026-11-26 03:33:17 [INFO] 状態=MonitorOff idle=30s 実効=30s
-2026-11-26 03:33:27 [INFO] 状態=MonitorOff idle=40s 実効=40s
-2026-11-26 03:33:28 [WARN] 状態: MonitorOff -> Warning（警告開始。あと約 29 秒でシャットダウン条件）
-2026-11-26 03:33:37 [INFO] 状態=Warning idle=51s 実効=50s シャットダウン条件まで 20s
-2026-11-26 03:33:47 [INFO] 状態=Warning idle=61s 実効=60s シャットダウン条件まで 10s
-2026-11-26 03:33:58 [INFO] 状態=Warning idle=71s 実効=70s シャットダウン条件まで 0s
-2026-11-26 03:33:59 [WARN] [TEST] シャットダウン条件に到達（テストモードのため実行しません）
-2026-11-26 03:33:59 [INFO] 状態: Warning -> TestShutdownReached（入力でリセット）
-2026-11-26 03:34:08 [INFO] 状態=TestShutdownReached idle=81s 実効=80s
-2026-11-26 03:34:16 [INFO] 入力を検出（直前のアイドル 88 秒）。カウントをリセット。
-2026-11-26 03:34:16 [INFO] 状態: TestShutdownReached -> Watching
-2026-11-26 03:34:18 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-26 03:34:28 [INFO] 状態=Watching idle=2s 実効=2s
-2026-11-26 03:34:38 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-26 03:34:47 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
-2026-11-26 03:34:48 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-26 03:34:58 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-26 03:35:08 [INFO] 状態=Watching idle=3s 実効=3s
-2026-11-26 03:35:18 [INFO] 状態=Watching idle=14s 実効=14s
-2026-11-26 03:35:22 [INFO] 入力を検出（直前のアイドル 17 秒）。カウントをリセット。
-2026-11-26 03:35:28 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-26 03:35:39 [INFO] 状態=Watching idle=7s 実効=7s
-2026-11-26 03:35:40 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
-2026-11-26 03:35:49 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-26 03:35:59 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-26 03:36:09 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-26 03:36:19 [INFO] 状態=Watching idle=7s 実効=7s
-2026-11-26 03:36:24 [INFO] 入力を検出（直前のアイドル 11 秒）。カウントをリセット。
-2026-11-26 03:36:29 [INFO] 状態=Watching idle=2s 実効=2s
-2026-11-26 03:36:39 [INFO] 状態=Watching idle=7s 実効=7s
-2026-11-26 03:36:44 [INFO] 入力を検出（直前のアイドル 11 秒）。カウントをリセット。
-2026-11-26 03:36:49 [INFO] 状態=Watching idle=5s 実効=5s
-2026-11-26 03:36:59 [INFO] 状態=Watching idle=15s 実効=15s
-2026-11-26 03:37:03 [INFO] 入力を検出（直前のアイドル 18 秒）。カウントをリセット。
-2026-11-26 03:37:10 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-26 03:37:19 [INFO] 入力を検出（直前のアイドル 9 秒）。カウントをリセット。
-2026-11-26 03:37:20 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-26 03:37:30 [INFO] 状態=Watching idle=10s 実効=10s
-2026-11-26 03:37:37 [INFO] 入力を検出（直前のアイドル 16 秒）。カウントをリセット。
-2026-11-26 03:37:40 [INFO] 状態=Watching idle=2s 実効=2s
-2026-11-26 03:37:50 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-26 03:37:51 [INFO] 停止
-2026-11-26 03:37:54 [INFO] 起動: Phase 2 / MonitorOff=20s Warn=40s Shutdown=70s FinalCountdown=30s DryRun=True
-2026-11-26 03:37:54 [INFO] テストモード: シャットダウン条件に到達してもログのみで、実際には実行しません。
-2026-11-26 03:37:54 [INFO] 起動時点のアイドル 0 秒は 0 として扱います。
-2026-11-26 03:38:04 [INFO] 状態=Watching idle=11s 実効=10s
-2026-11-26 03:38:14 [INFO] [DryRun] モニターOFF条件に到達（実効idle=20s）。実際には消しません。
-2026-11-26 03:38:14 [INFO] 状態: Watching -> MonitorOff
-2026-11-26 03:38:14 [INFO] 状態=MonitorOff idle=21s 実効=20s
-2026-11-26 03:38:24 [INFO] 状態=MonitorOff idle=31s 実効=30s
-2026-11-26 03:38:32 [INFO] 入力を検出（直前のアイドル 38 秒）。カウントをリセット。
-2026-11-26 03:38:32 [INFO] 状態: MonitorOff -> Watching
-2026-11-26 03:38:34 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-26 03:38:44 [INFO] 状態=Watching idle=9s 実効=9s
-2026-11-26 03:38:54 [INFO] 状態=Watching idle=19s 実効=19s
-2026-11-26 03:38:56 [INFO] [DryRun] モニターOFF条件に到達（実効idle=21s）。実際には消しません。
-2026-11-26 03:38:56 [INFO] 状態: Watching -> MonitorOff
-2026-11-26 03:39:04 [INFO] 状態=MonitorOff idle=29s 実効=29s
-2026-11-26 03:39:14 [INFO] 状態=MonitorOff idle=39s 実効=39s
-2026-11-26 03:39:15 [WARN] 状態: MonitorOff -> Warning（警告開始。あと約 30 秒でシャットダウン条件）
-2026-11-26 03:39:19 [INFO] 入力を検出（直前のアイドル 43 秒）。カウントをリセット。
-2026-11-26 03:39:19 [INFO] 状態: Warning -> Watching
-2026-11-26 03:39:25 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-26 03:39:26 [INFO] 停止
-2026-11-27 13:27:02 [INFO] 起動: Phase 3-2 / MonitorOff=60s Warn=120s Shutdown=240s FinalCountdown=30s DryRun=False
-2026-11-27 13:27:02 [INFO] テストモード: シャットダウン条件に到達してもログのみで、実際には実行しません。
-2026-11-27 13:27:03 [INFO] 起動時点のアイドル 3 秒は 0 として扱います。
-2026-11-27 13:27:08 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
-2026-11-27 13:27:13 [INFO] 状態=Watching idle=2s 実効=2s
-2026-11-27 13:27:23 [INFO] 状態=Watching idle=13s 実効=13s
-2026-11-27 13:27:33 [INFO] 状態=Watching idle=23s 実効=23s
-2026-11-27 13:27:43 [INFO] 状態=Watching idle=33s 実効=33s
-2026-11-27 13:27:53 [INFO] 状態=Watching idle=43s 実効=43s
-2026-11-27 13:28:03 [INFO] 状態=Watching idle=53s 実効=53s
-2026-11-27 13:28:22 [INFO] モニターOFFを送信（実効idle=60s）
-2026-11-27 13:28:22 [INFO] 状態: Watching -> MonitorOff
-2026-11-27 13:28:23 [INFO] 状態=MonitorOff idle=73s 実効=73s
-2026-11-27 13:28:33 [INFO] 状態=MonitorOff idle=83s 実効=83s
-2026-11-27 13:28:43 [INFO] 状態=MonitorOff idle=93s 実効=93s
-2026-11-27 13:28:53 [INFO] 状態=MonitorOff idle=103s 実効=103s
-2026-11-27 13:29:04 [INFO] 状態=MonitorOff idle=113s 実効=113s
-2026-11-27 13:29:11 [WARN] 状態: MonitorOff -> Warning（警告開始。あと約 120 秒でシャットダウン条件）
-2026-11-27 13:29:13 [INFO] XSOverlay 通知を送信: <b>PCの自動シャットダウン警告</b>
-2026-11-27 13:29:14 [INFO] 状態=Warning idle=124s 実効=124s シャットダウン条件まで 116s
-2026-11-27 13:29:21 [INFO] キャンセル要求を受信。カウントをリセット。
-2026-11-27 13:29:21 [INFO] 状態: Warning -> Watching
-2026-11-27 13:29:24 [INFO] 状態=Watching idle=3s 実効=3s
-2026-11-27 13:29:35 [INFO] 状態=Watching idle=13s 実効=13s
-2026-11-27 13:29:37 [INFO] 入力を検出（直前のアイドル 14 秒）。カウントをリセット。
-2026-11-27 13:29:45 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:29:55 [INFO] 状態=Watching idle=11s 実効=11s
-2026-11-27 13:30:00 [INFO] 入力を検出（直前のアイドル 16 秒）。カウントをリセット。
-2026-11-27 13:30:05 [INFO] 状態=Watching idle=2s 実効=2s
-2026-11-27 13:30:09 [INFO] 入力を検出（直前のアイドル 6 秒）。カウントをリセット。
-2026-11-27 13:30:10 [INFO] 停止
-2026-11-27 13:52:55 [INFO] 起動: Phase 3-2 / MonitorOff=60s Warn=120s Shutdown=240s FinalCountdown=30s DryRun=False
-2026-11-27 13:52:55 [INFO] テストモード: シャットダウン条件に到達してもログのみで、実際には実行しません。
-2026-11-27 13:52:55 [INFO] 起動時点のアイドル 2 秒は 0 として扱います。
-2026-11-27 13:53:05 [INFO] 状態=Watching idle=12s 実効=10s
-2026-11-27 13:53:15 [INFO] 状態=Watching idle=22s 実効=20s
-2026-11-27 13:53:25 [INFO] 状態=Watching idle=32s 実効=30s
-2026-11-27 13:53:35 [INFO] 状態=Watching idle=42s 実効=41s
-2026-11-27 13:53:46 [INFO] 状態=Watching idle=52s 実効=51s
-2026-11-27 13:53:56 [INFO] モニターOFFを送信（実効idle=61s）
-2026-11-27 13:53:56 [INFO] 状態: Watching -> MonitorOff
-2026-11-27 13:53:56 [INFO] 状態=MonitorOff idle=62s 実効=61s
-2026-11-27 13:54:06 [INFO] 状態=MonitorOff idle=73s 実効=71s
-2026-11-27 13:54:13 [INFO] 入力を検出（直前のアイドル 79 秒）。カウントをリセット。
-2026-11-27 13:54:13 [INFO] 状態: MonitorOff -> Watching
-2026-11-27 13:54:16 [INFO] 状態=Watching idle=2s 実効=2s
-2026-11-27 13:54:27 [INFO] 状態=Watching idle=12s 実効=12s
-2026-11-27 13:54:37 [INFO] 状態=Watching idle=22s 実効=22s
-2026-11-27 13:54:40 [INFO] 入力を検出（直前のアイドル 24 秒）。カウントをリセット。
-2026-11-27 13:54:47 [INFO] 状態=Watching idle=8s 実効=8s
-2026-11-27 13:54:48 [INFO] 入力を検出（直前のアイドル 8 秒）。カウントをリセット。
-2026-11-27 13:54:57 [INFO] 状態=Watching idle=6s 実効=6s
-2026-11-27 13:54:59 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
-2026-11-27 13:55:06 [INFO] 入力を検出（直前のアイドル 6 秒）。カウントをリセット。
-2026-11-27 13:55:07 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:55:16 [INFO] 入力を検出（直前のアイドル 6 秒）。カウントをリセット。
-2026-11-27 13:55:17 [INFO] 状態=Watching idle=2s 実効=2s
-2026-11-27 13:55:27 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-27 13:55:37 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:55:48 [INFO] 状態=Watching idle=2s 実効=2s
-2026-11-27 13:55:58 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-27 13:56:08 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:56:18 [INFO] 状態=Watching idle=9s 実効=9s
-2026-11-27 13:56:19 [INFO] 入力を検出（直前のアイドル 9 秒）。カウントをリセット。
-2026-11-27 13:56:28 [INFO] 状態=Watching idle=4s 実効=4s
-2026-11-27 13:56:34 [INFO] 入力を検出（直前のアイドル 9 秒）。カウントをリセット。
-2026-11-27 13:56:38 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-27 13:56:48 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-27 13:56:58 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:57:09 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:57:19 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:57:29 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:57:39 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:57:49 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-27 13:57:59 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-27 13:58:09 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-27 13:58:19 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:58:29 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
-2026-11-27 13:58:29 [INFO] 状態=Watching idle=0s 実効=0s
-2026-11-27 13:58:40 [INFO] 状態=Watching idle=3s 実効=3s
-2026-11-27 13:58:50 [INFO] 状態=Watching idle=3s 実効=3s
-2026-11-27 13:58:57 [INFO] 入力を検出（直前のアイドル 9 秒）。カウントをリセット。
-2026-11-27 13:59:00 [INFO] 状態=Watching idle=3s 実効=3s
-2026-11-27 13:59:05 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
-2026-11-27 13:59:10 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:59:17 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
-2026-11-27 13:59:20 [INFO] 状態=Watching idle=1s 実効=1s
-2026-11-27 13:59:21 [INFO] 停止
-2026-11-27 13:59:27 [INFO] 起動: Phase 3-2 / MonitorOff=60s Warn=120s Shutdown=240s FinalCountdown=30s DryRun=False
-2026-11-27 13:59:27 [INFO] テストモード: シャットダウン条件に到達してもログのみで、実際には実行しません。
-2026-11-27 13:59:27 [INFO] 起動時点のアイドル 1 秒は 0 として扱います。
-2026-11-27 13:59:37 [INFO] 状態=Watching idle=11s 実効=10s
-2026-11-27 13:59:47 [INFO] 状態=Watching idle=21s 実効=20s
-2026-11-27 13:59:57 [INFO] 状態=Watching idle=32s 実効=30s
-2026-11-27 14:00:07 [INFO] 状態=Watching idle=42s 実効=40s
-2026-11-27 14:00:17 [INFO] 状態=Watching idle=52s 実効=51s
-2026-11-27 14:00:27 [INFO] モニターOFFを送信（実効idle=61s）
-2026-11-27 14:00:27 [INFO] 状態: Watching -> MonitorOff
-2026-11-27 14:00:27 [INFO] 状態=MonitorOff idle=62s 実効=61s
-2026-11-27 14:00:38 [INFO] 状態=MonitorOff idle=72s 実効=71s
-2026-11-27 14:00:47 [INFO] 入力を検出（直前のアイドル 80 秒）。カウントをリセット。
-2026-11-27 14:00:47 [INFO] 状態: MonitorOff -> Watching
-2026-11-27 14:00:47 [INFO] 停止
+﻿2026-12-02 01:44:47 [INFO] 起動: Phase 4-1 / MonitorOff=900s Warn=4200s Shutdown=4500s FinalCountdown=30s DryRun=False
+2026-12-02 01:44:47 [INFO] 設定ファイル: C:\Users\mayus\Documents\GitHub\Neochikenchier\config.json
+2026-12-02 01:44:47 [INFO] テストモード: シャットダウン条件に到達してもログのみで、実際には実行しません。
+2026-12-02 01:45:24 [INFO] 入力を検出（直前のアイドル 14 秒）。カウントをリセット。
+2026-12-02 01:45:33 [INFO] 入力を検出（直前のアイドル 8 秒）。カウントをリセット。
+2026-12-02 01:45:47 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 01:47:41 [INFO] 起動: Phase 4-1 / MonitorOff=900s Warn=4200s Shutdown=4500s FinalCountdown=30s DryRun=False
+2026-12-02 01:47:41 [INFO] 設定ファイル: C:\Users\mayus\Documents\GitHub\Neochikenchier\config.json
+2026-12-02 01:47:41 [INFO] テストモード: シャットダウン条件に到達してもログのみで、実際には実行しません。
+2026-12-02 01:47:41 [INFO] 起動時点のアイドル 0 秒は 0 として扱います。
+2026-12-02 01:47:52 [INFO] 入力を検出（直前のアイドル 10 秒）。カウントをリセット。
+2026-12-02 01:48:40 [INFO] 入力を検出（直前のアイドル 15 秒）。カウントをリセット。
+2026-12-02 01:48:45 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 01:49:45 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 01:50:41 [INFO] 入力を検出（直前のアイドル 15 秒）。カウントをリセット。
+2026-12-02 01:50:46 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 01:51:46 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 01:52:47 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:23:25 [INFO] 起動: Phase 4-1 / MonitorOff=900s Warn=4200s Shutdown=4500s FinalCountdown=30s DryRun=False
+2026-12-02 15:23:25 [INFO] 設定ファイル: C:\Users\mayus\Documents\GitHub\Neochikenchier\config.json
+2026-12-02 15:23:25 [INFO] テストモード: シャットダウン条件に到達してもログのみで、実際には実行しません。
+2026-12-02 15:23:25 [INFO] 起動時点のアイドル 0 秒は 0 として扱います。
+2026-12-02 15:24:18 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
+2026-12-02 15:24:25 [INFO] 状態=Watching idle=6s 実効=6s
+2026-12-02 15:24:51 [INFO] 入力を検出（直前のアイドル 30 秒）。カウントをリセット。
+2026-12-02 15:25:06 [INFO] 入力を検出（直前のアイドル 13 秒）。カウントをリセット。
+2026-12-02 15:25:26 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:26:27 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:27:27 [INFO] 状態=Watching idle=7s 実効=7s
+2026-12-02 15:27:38 [INFO] 入力を検出（直前のアイドル 17 秒）。カウントをリセット。
+2026-12-02 15:28:03 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
+2026-12-02 15:28:28 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:29:03 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
+2026-12-02 15:29:18 [INFO] 入力を検出（直前のアイドル 9 秒）。カウントをリセット。
+2026-12-02 15:29:28 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:30:22 [INFO] 入力を検出（直前のアイドル 14 秒）。カウントをリセット。
+2026-12-02 15:30:29 [INFO] 状態=Watching idle=7s 実効=7s
+2026-12-02 15:30:51 [INFO] 入力を検出（直前のアイドル 29 秒）。カウントをリセット。
+2026-12-02 15:31:07 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
+2026-12-02 15:31:27 [INFO] 入力を検出（直前のアイドル 6 秒）。カウントをリセット。
+2026-12-02 15:31:30 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:31:50 [INFO] 入力を検出（直前のアイドル 6 秒）。カウントをリセット。
+2026-12-02 15:32:18 [INFO] 入力を検出（直前のアイドル 8 秒）。カウントをリセット。
+2026-12-02 15:32:31 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:32:50 [INFO] 入力を検出（直前のアイドル 6 秒）。カウントをリセット。
+2026-12-02 15:33:02 [INFO] 入力を検出（直前のアイドル 11 秒）。カウントをリセット。
+2026-12-02 15:33:16 [INFO] 入力を検出（直前のアイドル 14 秒）。カウントをリセット。
+2026-12-02 15:33:31 [INFO] 状態=Watching idle=4s 実効=4s
+2026-12-02 15:33:36 [INFO] 入力を検出（直前のアイドル 8 秒）。カウントをリセット。
+2026-12-02 15:33:55 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
+2026-12-02 15:34:32 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:35:32 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:36:00 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
+2026-12-02 15:36:33 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:36:45 [INFO] 入力を検出（直前のアイドル 8 秒）。カウントをリセット。
+2026-12-02 15:36:53 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
+2026-12-02 15:37:26 [INFO] 入力を検出（直前のアイドル 16 秒）。カウントをリセット。
+2026-12-02 15:37:33 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:38:02 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
+2026-12-02 15:38:34 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:39:17 [INFO] 入力を検出（直前のアイドル 8 秒）。カウントをリセット。
+2026-12-02 15:39:34 [INFO] 入力を検出（直前のアイドル 11 秒）。カウントをリセット。
+2026-12-02 15:39:34 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:40:11 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
+2026-12-02 15:40:35 [INFO] 状態=Watching idle=4s 実効=4s
+2026-12-02 15:40:43 [INFO] 入力を検出（直前のアイドル 11 秒）。カウントをリセット。
+2026-12-02 15:40:50 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
+2026-12-02 15:41:09 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
+2026-12-02 15:41:36 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:42:36 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:43:37 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:44:37 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:45:36 [INFO] 入力を検出（直前のアイドル 12 秒）。カウントをリセット。
+2026-12-02 15:45:38 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:46:20 [INFO] 入力を検出（直前のアイドル 11 秒）。カウントをリセット。
+2026-12-02 15:46:39 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:47:39 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:48:17 [INFO] 入力を検出（直前のアイドル 28 秒）。カウントをリセット。
+2026-12-02 15:48:28 [INFO] 入力を検出（直前のアイドル 9 秒）。カウントをリセット。
+2026-12-02 15:48:40 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 15:49:41 [INFO] 状態=Watching idle=54s 実効=54s
+2026-12-02 15:50:41 [INFO] 状態=Watching idle=115s 実効=115s
+2026-12-02 15:51:42 [INFO] 状態=Watching idle=175s 実効=175s
+2026-12-02 15:52:42 [INFO] 状態=Watching idle=236s 実効=236s
+2026-12-02 15:53:43 [INFO] 状態=Watching idle=296s 実効=296s
+2026-12-02 15:54:44 [INFO] 状態=Watching idle=357s 実効=357s
+2026-12-02 15:55:44 [INFO] 状態=Watching idle=418s 実効=418s
+2026-12-02 15:56:45 [INFO] 状態=Watching idle=478s 実効=478s
+2026-12-02 15:57:45 [INFO] 状態=Watching idle=539s 実効=539s
+2026-12-02 15:58:46 [INFO] 状態=Watching idle=600s 実効=600s
+2026-12-02 15:59:47 [INFO] 状態=Watching idle=660s 実効=660s
+2026-12-02 16:00:47 [INFO] 状態=Watching idle=721s 実効=721s
+2026-12-02 16:00:55 [INFO] 入力を検出（直前のアイドル 728 秒）。カウントをリセット。
+2026-12-02 16:01:08 [INFO] 入力を検出（直前のアイドル 9 秒）。カウントをリセット。
+2026-12-02 16:01:19 [INFO] 入力を検出（直前のアイドル 5 秒）。カウントをリセット。
+2026-12-02 16:01:48 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 16:02:49 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 16:03:49 [INFO] 状態=Watching idle=17s 実効=17s
+2026-12-02 16:04:10 [INFO] 入力を検出（直前のアイドル 37 秒）。カウントをリセット。
+2026-12-02 16:04:50 [INFO] 状態=Watching idle=1s 実効=1s
+2026-12-02 16:05:18 [INFO] 入力を検出（直前のアイドル 11 秒）。カウントをリセット。
+2026-12-02 16:05:50 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 16:06:51 [INFO] 状態=Watching idle=3s 実効=3s
+2026-12-02 16:07:52 [INFO] 状態=Watching idle=60s 実効=60s
+2026-12-02 16:08:52 [INFO] 状態=Watching idle=120s 実効=120s
+2026-12-02 16:09:53 [INFO] 状態=Watching idle=181s 実効=181s
+2026-12-02 16:10:53 [INFO] 状態=Watching idle=242s 実効=242s
+2026-12-02 16:11:54 [INFO] 状態=Watching idle=302s 実効=302s
+2026-12-02 16:12:55 [INFO] 状態=Watching idle=363s 実効=363s
+2026-12-02 16:13:55 [INFO] 状態=Watching idle=423s 実効=423s
+2026-12-02 16:14:56 [INFO] 状態=Watching idle=484s 実効=484s
+2026-12-02 16:15:56 [INFO] 状態=Watching idle=544s 実効=544s
+2026-12-02 16:16:57 [INFO] 状態=Watching idle=605s 実効=605s
+2026-12-02 16:17:58 [INFO] 状態=Watching idle=666s 実効=666s
+2026-12-02 16:18:58 [INFO] 状態=Watching idle=726s 実効=726s
+2026-12-02 16:19:59 [INFO] 状態=Watching idle=787s 実効=787s
+2026-12-02 16:20:59 [INFO] 状態=Watching idle=847s 実効=847s
+2026-12-02 16:21:52 [INFO] モニターOFFを送信（実効idle=900s）
+2026-12-02 16:21:52 [INFO] 状態: Watching -> MonitorOff
+2026-12-02 16:22:00 [INFO] 状態=MonitorOff idle=908s 実効=908s
+2026-12-02 16:23:01 [INFO] 状態=MonitorOff idle=969s 実効=969s
+2026-12-02 16:24:01 [INFO] 状態=MonitorOff idle=1,030s 実効=1,030s
+2026-12-02 16:25:02 [INFO] 状態=MonitorOff idle=1,090s 実効=1,090s
+2026-12-02 16:26:03 [INFO] 状態=MonitorOff idle=1,151s 実効=1,151s
+2026-12-02 16:27:03 [INFO] 状態=MonitorOff idle=1,211s 実効=1,211s
+2026-12-02 16:28:04 [INFO] 状態=MonitorOff idle=1,272s 実効=1,272s
+2026-12-02 16:29:05 [INFO] 状態=MonitorOff idle=1,333s 実効=1,333s
+2026-12-02 16:30:05 [INFO] 状態=MonitorOff idle=1,393s 実効=1,393s
+2026-12-02 16:31:06 [INFO] 状態=MonitorOff idle=1,454s 実効=1,454s
+2026-12-02 16:32:06 [INFO] 状態=MonitorOff idle=1,515s 実効=1,515s
+2026-12-02 16:33:07 [INFO] 状態=MonitorOff idle=1,575s 実効=1,575s
+2026-12-02 16:34:08 [INFO] 状態=MonitorOff idle=1,636s 実効=1,636s
+2026-12-02 16:35:08 [INFO] 状態=MonitorOff idle=1,696s 実効=1,696s
+2026-12-02 16:36:09 [INFO] 状態=MonitorOff idle=1,757s 実効=1,757s
+2026-12-02 16:37:09 [INFO] 状態=MonitorOff idle=1,818s 実効=1,818s
+2026-12-02 16:38:10 [INFO] 状態=MonitorOff idle=1,878s 実効=1,878s
+2026-12-02 16:39:11 [INFO] 状態=MonitorOff idle=1,939s 実効=1,939s
+2026-12-02 16:40:11 [INFO] 状態=MonitorOff idle=1,999s 実効=1,999s
+2026-12-02 16:41:12 [INFO] 状態=MonitorOff idle=2,060s 実効=2,060s
+2026-12-02 16:42:13 [INFO] 状態=MonitorOff idle=2,121s 実効=2,121s
+2026-12-02 16:43:13 [INFO] 状態=MonitorOff idle=2,181s 実効=2,181s
+2026-12-02 16:44:13 [INFO] 入力を検出（直前のアイドル 2,240 秒）。カウントをリセット。
+2026-12-02 16:44:13 [INFO] 状態: MonitorOff -> Watching
+2026-12-02 16:44:14 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 16:45:14 [INFO] 状態=Watching idle=1s 実効=1s
+2026-12-02 16:46:15 [INFO] 状態=Watching idle=10s 実効=10s
+2026-12-02 16:47:00 [INFO] 入力を検出（直前のアイドル 54 秒）。カウントをリセット。
+2026-12-02 16:47:16 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 16:48:16 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 16:49:10 [INFO] 入力を検出（直前のアイドル 9 秒）。カウントをリセット。
+2026-12-02 16:49:17 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 16:49:42 [INFO] 入力を検出（直前のアイドル 6 秒）。カウントをリセット。
+2026-12-02 16:50:17 [INFO] 状態=Watching idle=0s 実効=0s
+2026-12-02 16:53:38 [INFO] 起動: Phase 4-1 / MonitorOff=60s Warn=120s Shutdown=420s FinalCountdown=30s DryRun=False
+2026-12-02 16:53:38 [INFO] 設定ファイル: C:\Users\mayus\Documents\GitHub\Neochikenchier\config.json
+2026-12-02 16:53:38 [WARN] *** 本番モード: 条件到達時に shutdown.exe /s を実行します（/f なし）***
+2026-12-02 16:53:38 [INFO] 起動時点のアイドル 1 秒は 0 として扱います。
+2026-12-02 16:54:39 [INFO] 状態=Watching idle=58s 実効=58s
+2026-12-02 16:54:42 [INFO] モニターOFFを送信（実効idle=61s）
+2026-12-02 16:54:42 [INFO] 状態: Watching -> MonitorOff
+2026-12-02 16:55:40 [INFO] 状態=MonitorOff idle=118s 実効=118s
+2026-12-02 16:55:42 [WARN] 状態: MonitorOff -> Warning（警告開始。あと約 300 秒でシャットダウン条件）
+2026-12-02 16:55:45 [WARN] XSOverlay 通知に失敗（未起動の可能性。無視して続行）: "0" 個の引数を指定して "GetResult" を呼び出し中に例外が発生しました: "リモート サーバーに接続できません。"
+2026-12-02 16:55:46 [INFO] 入力を検出（直前のアイドル 120 秒）。カウントをリセット。
+2026-12-02 16:55:46 [INFO] 状態: Warning -> Watching
+2026-12-02 16:56:40 [INFO] 状態=Watching idle=52s 実効=52s
+2026-12-02 16:56:48 [INFO] モニターOFFを送信（実効idle=60s）
+2026-12-02 16:56:48 [INFO] 状態: Watching -> MonitorOff
+2026-12-02 16:57:41 [INFO] 状態=MonitorOff idle=113s 実効=113s
+2026-12-02 16:57:48 [WARN] 状態: MonitorOff -> Warning（警告開始。あと約 300 秒でシャットダウン条件）
+2026-12-02 16:58:42 [INFO] 状態=Warning idle=174s 実効=174s シャットダウン条件まで 246s
+2026-12-02 16:59:42 [INFO] 状態=Warning idle=234s 実効=234s シャットダウン条件まで 186s
+2026-12-02 17:00:43 [INFO] 状態=Warning idle=295s 実効=295s シャットダウン条件まで 125s
+2026-12-02 17:01:44 [INFO] 状態=Warning idle=355s 実効=355s シャットダウン条件まで 65s
+2026-12-02 17:02:44 [INFO] 状態=Warning idle=416s 実効=416s シャットダウン条件まで 4s
+2026-12-02 17:02:48 [WARN] シャットダウン条件に到達。shutdown.exe /s /t 30 を実行します。
+2026-12-02 17:02:52 [WARN] 状態: Warning -> ShuttingDown（入力またはキャンセルで中止できます）
+2026-12-02 17:19:00 [INFO] 起動: Phase 4-1 / MonitorOff=20s Warn=40s Shutdown=70s FinalCountdown=30s DryRun=True
+2026-12-02 17:19:00 [INFO] 設定ファイル: C:\Users\mayus\Documents\GitHub\Neochikenchier\config.json
+2026-12-02 17:19:00 [INFO] テストモード: シャットダウン条件に到達してもログのみで、実際には実行しません。
+2026-12-02 17:19:00 [INFO] 起動時点のアイドル 1 秒は 0 として扱います。
+2026-12-02 17:19:15 [INFO] 入力を検出（直前のアイドル 14 秒）。カウントをリセット。
+2026-12-02 17:19:29 [INFO] 入力を検出（直前のアイドル 7 秒）。カウントをリセット。
+2026-12-02 17:19:35 [INFO] 停止

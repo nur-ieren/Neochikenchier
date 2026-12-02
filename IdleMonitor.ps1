@@ -1,6 +1,6 @@
 ﻿<#
 .SYNOPSIS
-    PC自動シャットダウン・寝落ち防止システム Phase 3-2（XSOverlay通知・状態ファイル追加）
+    PC自動シャットダウン・寝落ち防止システム Phase 4-1（設定ファイル対応）
     アイドル検出 / モニターOFF / 警告音 / シャットダウン（既定はテストモード）/ キャンセル
 
 .DESCRIPTION
@@ -42,8 +42,12 @@ param(
     [ValidateRange(10, 3600)]   [int]$HeartbeatSeconds = 60,
     [string]$WarningSoundPath = '',
     [string]$LogPath = '',
+    [string]$ConfigPath = '',   # 既定: スクリプトと同じフォルダの config.json
     [ValidateRange(1, 65535)]   [int]$XsoPort = 42070,
     [ValidateRange(10, 600)]    [int]$XsoNotifyIntervalSeconds = 60,
+    [ValidateRange(0.0, 1.0)]   [double]$SoundVolume = 0.67,       # 通常の警告音量（0〜1）
+    [ValidateRange(0.0, 1.0)]   [double]$FinalSoundVolume = 1.0,   # 最終カウントダウン中の音量（0〜1）
+    [switch]$LegacySound,      # 音量調整なしの旧方式（SoundPlayer）で鳴らす
     [switch]$NoXso,            # XSOverlay への通知を送らない
     [switch]$EnableShutdown,   # 本番シャットダウンを許可（shutdown.enabled も必要）
     [switch]$DryRun            # モニターOFFも実際には行わない（ログのみ）
@@ -55,13 +59,6 @@ $ErrorActionPreference = 'Stop'
 # ---------------------------------------------------------------
 # 引数チェック・パス解決
 # ---------------------------------------------------------------
-if ($WarnSeconds -le $MonitorOffSeconds) {
-    Write-Host 'エラー: WarnSeconds は MonitorOffSeconds より大きくしてください。'; exit 2
-}
-if (($ShutdownSeconds - $WarnSeconds) -lt 20) {
-    Write-Host 'エラー: ShutdownSeconds は WarnSeconds より 20 秒以上大きくしてください。'; exit 2
-}
-
 $scriptDir = $PSScriptRoot
 if ([string]::IsNullOrWhiteSpace($scriptDir) -and $MyInvocation.MyCommand.Path) {
     $scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
@@ -70,6 +67,81 @@ if ([string]::IsNullOrWhiteSpace($scriptDir)) { $scriptDir = (Get-Location).Path
 if ([string]::IsNullOrWhiteSpace($LogPath)) { $LogPath = Join-Path $scriptDir 'logs\idle-monitor.log' }
 if ([string]::IsNullOrWhiteSpace($WarningSoundPath)) { $WarningSoundPath = Join-Path $env:WINDIR 'Media\Alarm01.wav' }
 $StateFilePath = Join-Path $scriptDir 'state.json'
+
+# 起動前のエラーもログに残す（自動起動では画面が見えないため）
+function Write-EarlyError {
+    param([string]$Message)
+    Write-Host $Message
+    try {
+        $dir = Split-Path -Parent $LogPath
+        if ($dir -and -not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null }
+        Add-Content -LiteralPath $LogPath -Value ('{0} [ERROR] {1}' -f (Get-Date -Format 'yyyy-MM-dd HH:mm:ss'), $Message) -Encoding UTF8
+    }
+    catch { }
+}
+
+# ---------------------------------------------------------------
+# 設定ファイル（優先順位: コマンドライン引数 > config.json > 既定値）
+# ---------------------------------------------------------------
+if ([string]::IsNullOrWhiteSpace($ConfigPath)) { $ConfigPath = Join-Path $scriptDir 'config.json' }
+$configLoaded = $false
+if (Test-Path -LiteralPath $ConfigPath) {
+    try {
+        $cfg = Get-Content -LiteralPath $ConfigPath -Raw -Encoding UTF8 | ConvertFrom-Json
+        $cfgNames = @($cfg.PSObject.Properties | ForEach-Object { $_.Name })
+        $getCfg = { param($n) if ($cfgNames -contains $n) { return $cfg.$n } else { return $null } }
+
+        $v = & $getCfg 'monitorOffMinutes'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('MonitorOffSeconds')) {
+            $MonitorOffSeconds = [int][Math]::Round([double]$v * 60)
+        }
+        $v = & $getCfg 'shutdownAfterMonitorOffMinutes'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('ShutdownSeconds')) {
+            $ShutdownSeconds = $MonitorOffSeconds + [int][Math]::Round([double]$v * 60)
+        }
+        $v = & $getCfg 'warningMinutes'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('WarnSeconds')) {
+            $WarnSeconds = $ShutdownSeconds - [int][Math]::Round([double]$v * 60)
+        }
+        $v = & $getCfg 'finalCountdownSeconds'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('FinalCountdownSeconds')) { $FinalCountdownSeconds = [int]$v }
+        $v = & $getCfg 'soundIntervalSeconds'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('SoundIntervalSeconds')) { $SoundIntervalSeconds = [int]$v }
+        $v = & $getCfg 'warningSoundPath'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('WarningSoundPath')) { $WarningSoundPath = [string]$v }
+        $v = & $getCfg 'xsoPort'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('XsoPort')) { $XsoPort = [int]$v }
+        $v = & $getCfg 'xsoNotifyIntervalSeconds'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('XsoNotifyIntervalSeconds')) { $XsoNotifyIntervalSeconds = [int]$v }
+        $v = & $getCfg 'soundVolume'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('SoundVolume')) { $SoundVolume = [double]$v }
+        $v = & $getCfg 'finalSoundVolume'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('FinalSoundVolume')) { $FinalSoundVolume = [double]$v }
+        $v = & $getCfg 'legacySound'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('LegacySound') -and [bool]$v) { $LegacySound = $true }
+        $v = & $getCfg 'xsoEnabled'
+        if ($null -ne $v -and -not $PSBoundParameters.ContainsKey('NoXso') -and -not [bool]$v) { $NoXso = $true }
+        $configLoaded = $true
+    }
+    catch {
+        Write-EarlyError ('設定ファイルの読み込みに失敗しました: {0} ({1})' -f $ConfigPath, $_.Exception.Message)
+        exit 2
+    }
+}
+# config.json で warningSoundPath が空の場合は既定の音に戻す
+if ([string]::IsNullOrWhiteSpace($WarningSoundPath)) { $WarningSoundPath = Join-Path $env:WINDIR 'Media\Alarm01.wav' }
+
+# ---------------------------------------------------------------
+# 設定値の整合性チェック
+# ---------------------------------------------------------------
+if ($WarnSeconds -le $MonitorOffSeconds) {
+    Write-EarlyError ('エラー: 警告開始({0}秒)は モニターOFF({1}秒)より後にしてください。' -f $WarnSeconds, $MonitorOffSeconds)
+    exit 2
+}
+if (($ShutdownSeconds - $WarnSeconds) -lt 20) {
+    Write-EarlyError ('エラー: シャットダウン({0}秒)は 警告開始({1}秒)より 20 秒以上後にしてください。' -f $ShutdownSeconds, $WarnSeconds)
+    exit 2
+}
 
 # ---------------------------------------------------------------
 # Win32 API
@@ -163,9 +235,35 @@ function Get-IdleSeconds {
 # ---------------------------------------------------------------
 # 警告音（失敗してもシャットダウン処理は止めない）
 # ---------------------------------------------------------------
-$script:player = $null
+$script:player = $null          # SoundPlayer（音量は変えられない。フォールバック用）
+$script:mediaPlayer = $null     # MediaPlayer（音量を指定できる）
+$script:mediaPlayed = $false
+$script:mediaFailed = $false
 
 function Start-WarningSound {
+    param([double]$Volume = 1.0)
+
+    # 1) MediaPlayer（音量指定あり）
+    if (-not $LegacySound -and -not $script:mediaFailed -and (Test-Path -LiteralPath $WarningSoundPath)) {
+        try {
+            if ($null -eq $script:mediaPlayer) {
+                Add-Type -AssemblyName PresentationCore
+                $script:mediaPlayer = New-Object System.Windows.Media.MediaPlayer
+                $script:mediaPlayer.Open((New-Object System.Uri($WarningSoundPath)))
+            }
+            $script:mediaPlayer.Volume = $Volume
+            if ($script:mediaPlayed) { $script:mediaPlayer.Position = [TimeSpan]::Zero }
+            $script:mediaPlayer.Play()
+            $script:mediaPlayed = $true
+            return
+        }
+        catch {
+            Write-Log WARN ('MediaPlayer での再生に失敗。音量調整なしの再生に切り替えます: ' + $_.Exception.Message)
+            $script:mediaFailed = $true
+        }
+    }
+
+    # 2) フォールバック: SoundPlayer（音量は変えられない）
     try {
         if ($null -eq $script:player -and (Test-Path -LiteralPath $WarningSoundPath)) {
             $script:player = New-Object System.Media.SoundPlayer $WarningSoundPath
@@ -181,6 +279,7 @@ function Start-WarningSound {
 }
 
 function Stop-WarningSound {
+    try { if ($null -ne $script:mediaPlayer) { $script:mediaPlayer.Stop() } } catch { }
     try { if ($null -ne $script:player) { $script:player.Stop() } } catch { }
 }
 
@@ -222,9 +321,12 @@ function Send-XsoNotification {
         [string]$Title,
         [string]$Content,
         [double]$Timeout = 6.0,
-        [string]$Audio = 'warning'
+        [string]$Audio = 'warning',
+        [double]$Volume = -1.0
     )
     if ($NoXso) { return }
+    $vol = $Volume
+    if ($vol -lt 0) { $vol = $SoundVolume }
     if ([DateTime]::Now -lt $script:xsoNextTry) { return }
     $ws = $null
     try {
@@ -233,7 +335,7 @@ function Send-XsoNotification {
         $cts = New-Object System.Threading.CancellationTokenSource
         $cts.CancelAfter(3000)
         [void]$ws.ConnectAsync($uri, $cts.Token).GetAwaiter().GetResult()
-        $payload = @{ title = $Title; content = $Content; timeout = $Timeout; volume = 0.8; audioPath = $Audio; sourceApp = 'PcIdleGuard' } | ConvertTo-Json -Compress
+        $payload = @{ title = $Title; content = $Content; timeout = $Timeout; volume = $vol; audioPath = $Audio; sourceApp = 'PcIdleGuard' } | ConvertTo-Json -Compress
         $msg = [ordered]@{ sender = 'PcIdleGuard'; target = 'xsoverlay'; command = 'SendNotification'; jsonData = $payload; rawData = $null } | ConvertTo-Json -Compress
         $bytes = [System.Text.Encoding]::UTF8.GetBytes($msg)
         $seg = New-Object 'System.ArraySegment[byte]' -ArgumentList (, $bytes)
@@ -281,6 +383,7 @@ if (-not $createdNew) {
     exit 1
 }
 $cancelEvent = New-Object System.Threading.EventWaitHandle($false, [System.Threading.EventResetMode]::AutoReset, 'Local\PcIdleGuard.Cancel')
+$stopEvent = New-Object System.Threading.EventWaitHandle($false, [System.Threading.EventResetMode]::ManualReset, 'Local\PcIdleGuard.Stop')
 
 # ---------------------------------------------------------------
 # メイン
@@ -300,8 +403,12 @@ $lastWrittenState = ''
 $lastXsoNotify = -9999.0
 
 try {
-    Write-Log INFO ('起動: Phase 3-2 / MonitorOff={0}s Warn={1}s Shutdown={2}s FinalCountdown={3}s DryRun={4}' -f `
+    Write-Log INFO ('起動: Phase 4-1 / MonitorOff={0}s Warn={1}s Shutdown={2}s FinalCountdown={3}s DryRun={4}' -f `
             $MonitorOffSeconds, $WarnSeconds, $ShutdownSeconds, $FinalCountdownSeconds, [bool]$DryRun)
+
+    Write-Log INFO ('警告音量: 通常={0:P0} / 最終カウントダウン={1:P0} / 旧方式={2}' -f $SoundVolume, $FinalSoundVolume, [bool]$LegacySound)
+    if ($configLoaded) { Write-Log INFO ('設定ファイル: ' + $ConfigPath) }
+    else { Write-Log INFO '設定ファイルなし（既定値と引数を使用）' }
 
     # --- 本番シャットダウンの許可判定（二重ロック + 警告時間の下限） ---
     if ($EnableShutdown) {
@@ -337,6 +444,12 @@ try {
     while ($true) {
         Start-Sleep -Seconds $PollSeconds
 
+        # 停止要求（Stop-IdleMonitor.ps1）。正常終了するので、タスクの再起動対象にならない
+        if ($stopEvent.WaitOne(0)) {
+            Write-Log INFO '停止要求を受信。終了します。'
+            break
+        }
+
         $now = $sw.Elapsed.TotalSeconds
         $elapsed = $now - $lastTick
         $lastTick = $now
@@ -355,7 +468,7 @@ try {
 
         if ($resetReason -ne '') {
             if ($resetReason -eq 'input') { $offset = 0.0 } else { $offset = $idle }
-            if ($state -eq 'ShuttingDown') { Stop-PendingShutdown }
+            if ($state -eq 'ShuttingDown' -and $armed) { Stop-PendingShutdown }
             Stop-WarningSound
             if ($state -ne 'Watching' -or $resetReason -eq 'cancel' -or $prevIdle -ge 5.0) {
                 if ($resetReason -eq 'input') {
@@ -412,7 +525,8 @@ try {
         # --- 警告音（Warning / ShuttingDown 中） ---
         if ($state -eq 'Warning' -or $state -eq 'ShuttingDown') {
             if (($now - $lastSound) -ge $SoundIntervalSeconds) {
-                Start-WarningSound
+                if ($state -eq 'ShuttingDown') { Start-WarningSound $FinalSoundVolume }
+                else { Start-WarningSound $SoundVolume }
                 $lastSound = $now
             }
         }
@@ -439,7 +553,8 @@ try {
                     if (Invoke-Shutdown) {
                         $state = 'ShuttingDown'
                         $shutdownStartedAt = $now
-                        Send-XsoNotification '<b>まもなくシャットダウンします</b>' ("あと約{0}秒でシャットダウンします。`n今すぐキャンセルするには、デスクトップのオーバーレイにレーザーを向けて動かすか、PCを操作してください。" -f $FinalCountdownSeconds) 10.0 'error'
+                        $lastSound = -9999.0
+                        Send-XsoNotification '<b>まもなくシャットダウンします</b>' ("あと約{0}秒でシャットダウンします。`n今すぐキャンセルするには、デスクトップのオーバーレイにレーザーを向けて動かすか、PCを操作してください。" -f $FinalCountdownSeconds) 10.0 'error' $FinalSoundVolume
                         Write-Log WARN '状態: Warning -> ShuttingDown（入力またはキャンセルで中止できます）'
                     }
                     else {
@@ -449,16 +564,26 @@ try {
                     }
                 }
                 else {
-                    Write-Log WARN '[TEST] シャットダウン条件に到達（テストモードのため実行しません）'
-                    Send-XsoNotification '<b>[テスト] シャットダウン条件に到達</b>' 'テストモードのため、実際にはシャットダウンしません。' 6.0 'default'
-                    $state = 'TestShutdownReached'
-                    Stop-WarningSound
-                    Write-Log INFO '状態: Warning -> TestShutdownReached（入力でリセット）'
+                    Write-Log WARN ('[TEST] シャットダウン条件に到達。最終カウントダウン({0}秒)を模擬します（実際には実行しません）' -f $FinalCountdownSeconds)
+                    Send-XsoNotification '<b>[テスト] まもなくシャットダウン（模擬）</b>' ("テストモードのため、実際にはシャットダウンしません。`nあと約{0}秒の模擬カウントダウンです。" -f $FinalCountdownSeconds) 10.0 'error' $FinalSoundVolume
+                    $state = 'ShuttingDown'
+                    $shutdownStartedAt = $now
+                    $lastSound = -9999.0
+                    Write-Log INFO '状態: Warning -> ShuttingDown（テスト: 模擬カウントダウン。入力でリセット）'
                 }
             }
         }
         elseif ($state -eq 'ShuttingDown') {
-            if (($now - $shutdownStartedAt) -gt ($FinalCountdownSeconds + 60)) {
+            $sdElapsed = $now - $shutdownStartedAt
+            if (-not $armed) {
+                if ($sdElapsed -ge $FinalCountdownSeconds) {
+                    Write-Log WARN '[TEST] 模擬カウントダウン終了。本番ならここでシャットダウンされます（テストモードのため実行しません）'
+                    $state = 'TestShutdownReached'
+                    Stop-WarningSound
+                    Write-Log INFO '状態: ShuttingDown -> TestShutdownReached（入力でリセット）'
+                }
+            }
+            elseif ($sdElapsed -gt ($FinalCountdownSeconds + 60)) {
                 Write-Log WARN 'shutdown 開始から想定時間を超えても終了していません（アプリが阻止している可能性）。'
                 $state = 'ShutdownStalled'
                 Stop-WarningSound
@@ -487,10 +612,11 @@ try {
 }
 finally {
     # 中断時は予約済みのシャットダウンを必ず取り消す（安全側）
-    if ($state -eq 'ShuttingDown') { Stop-PendingShutdown }
+    if ($state -eq 'ShuttingDown' -and $armed) { Stop-PendingShutdown }
     Stop-WarningSound
     Write-StateFile 'Stopped' 0
     Write-Log INFO '停止'
     try { $cancelEvent.Dispose() } catch { }
+    try { $stopEvent.Dispose() } catch { }
     try { $mutex.ReleaseMutex(); $mutex.Dispose() } catch { }
 }
