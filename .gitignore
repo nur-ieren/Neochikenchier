@@ -1,0 +1,7 @@
+# 本番ロック（空ファイルの有無で判定する。clone 直後に有効化されないよう除外する）
+shutdown.enabled
+
+# 実行時ファイル
+logs/
+state.json
+*.bak.ps1

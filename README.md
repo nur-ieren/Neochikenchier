@@ -24,7 +24,8 @@ Windows 11 / Windows PowerShell 5.1 向け。スリープ・休止状態には�
 | `Stop-IdleGuard.ps1` | 安全に停止（`-Disable` で自動起動も無効化） |
 | `CancelIdle.ps1` | 入力なしでアイドルをリセット（キャンセル通知） |
 | `CancelWindow.ps1` | 大きなキャンセルボタンのウィンドウ（任意。XSOverlayでキャプチャして使う） |
-| `tools/` | 調査・検証用（`IdleProbe` / `IdleCulprit` / `XsoProbe` / `OverlayVisibilityTest` / `SoundTest`） |
+| `XsoProbe.ps1` | XSOverlay のキャプチャ確認用（リポジトリ直下） |
+| `tools/` | 調査・検証用（`IdleProbe` / `IdleCulprit` / `OverlayVisibilityTest` / `SoundTest`） |
 
 ログ: `logs\idle-monitor.log`（5MBで1世代退避） / 状態: `state.json`
 
